@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dharun M | Portfolio</title>
-  <meta name="description" content="Portfolio of Dharun M, B.Tech Computer Science and Business Systems student.">
+  <meta name="description" content="Portfolio of Dharun M, B.Tech Computer Science and Business Systems student at PERI Institute of Technology.">
 
   <!-- Google Fonts: Sora for headings, Inter for body text -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,10 +23,41 @@
     <div class="blob blob-peach"></div>
   </div>
 
-  <!-- Floating pill-shaped navigation menu at the bottom center -->
+  <!-- Mobile-only top header with hamburger menu -->
+  <header class="mobile-header">
+    <a href="#home" class="mobile-brand">Dharun M</a>
+    <button
+      type="button"
+      class="hamburger-btn"
+      id="hamburgerBtn"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="mobileMenu"
+    >
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+      <span class="hamburger-line"></span>
+    </button>
+  </header>
+
+  <!-- Mobile slide-down glass menu -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#home" class="mobile-link active">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#internship" class="mobile-link">Internship</a>
+    <a href="#journey" class="mobile-link">Journey</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#education" class="mobile-link">Education</a>
+    <a href="#certificates" class="mobile-link">Certificates</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </nav>
+
+  <!-- Desktop/tablet floating pill-shaped navigation at the bottom center -->
   <nav class="pill-nav" aria-label="Portfolio navigation">
     <a href="#home" class="pill-link active">Home</a>
     <a href="#about" class="pill-link">About</a>
+    <a href="#internship" class="pill-link">Internship</a>
     <a href="#journey" class="pill-link">Journey</a>
     <a href="#skills" class="pill-link">Skills</a>
     <a href="#projects" class="pill-link">Projects</a>
@@ -36,7 +67,7 @@
   </nav>
 
   <main>
-    <!-- Home section -->
+    <!-- Home / Hero section -->
     <section id="home" class="hero">
       <div class="container hero-layout">
         <!-- Left on desktop: text and buttons -->
@@ -51,10 +82,20 @@
           </div>
         </div>
 
-        <!-- Right on desktop (above name on mobile): 3D crystal visual -->
-        <div class="hero-visual entrance delay-2" id="heroVisual" aria-hidden="true">
-          <canvas id="crystalCanvas"></canvas>
-          <div class="crystal-fallback" id="crystalFallback"></div>
+        <!-- Right on desktop (above name on mobile): subtle 3D crystal behind round photo -->
+        <div class="hero-visual entrance delay-2" id="heroVisual">
+          <canvas id="crystalCanvas" aria-hidden="true"></canvas>
+          <div class="crystal-fallback" aria-hidden="true"></div>
+
+          <div class="profile-ring">
+            <div class="profile-fallback" aria-hidden="true">DM</div>
+            <img
+              src="images/profile.jpg"
+              alt="Portrait of Dharun M"
+              class="profile-photo"
+              onerror="this.style.display='none';"
+            >
+          </div>
         </div>
       </div>
     </section>
@@ -63,11 +104,28 @@
     <section id="about" class="section">
       <div class="container">
         <h2 class="section-heading scroll-reveal">About</h2>
-        <div class="about-card aurora-card scroll-reveal">
+        <div class="about-card aurora-card tilt-card scroll-reveal">
           <p class="about-text">
             I am Dharun M, a B.Tech Computer Science and Business Systems student at PERI Institute of Technology (2023-2027). I am learning Python and building practical projects, including an AI Predictive Personnel Stress and Welfare Monitoring System. I am looking for internship and job opportunities.
           </p>
         </div>
+      </div>
+    </section>
+
+    <!-- Internship section -->
+    <section id="internship" class="section">
+      <div class="container">
+        <h2 class="section-heading scroll-reveal">Internship</h2>
+        <article class="internship-card aurora-card tilt-card scroll-reveal">
+          <div class="internship-top">
+            <div>
+              <h3 class="internship-role">Python Programming Intern</h3>
+              <p class="internship-company">InternPe</p>
+            </div>
+            <span class="internship-date">July - August 2026</span>
+          </div>
+          <p class="internship-duration">Duration: Two weeks</p>
+        </article>
       </div>
     </section>
 
@@ -79,7 +137,7 @@
         <div class="journey-timeline">
           <div class="journey-item scroll-reveal">
             <span class="journey-dot" aria-hidden="true"></span>
-            <div class="journey-card aurora-card">
+            <div class="journey-card aurora-card tilt-card">
               <span class="journey-label">2023</span>
               <p class="journey-text">Started B.Tech CSBS at PERI Institute of Technology</p>
             </div>
@@ -87,7 +145,7 @@
 
           <div class="journey-item scroll-reveal">
             <span class="journey-dot" aria-hidden="true"></span>
-            <div class="journey-card aurora-card">
+            <div class="journey-card aurora-card tilt-card">
               <span class="journey-label">Workshop</span>
               <p class="journey-text">Full Stack Development, VIT</p>
             </div>
@@ -95,7 +153,7 @@
 
           <div class="journey-item scroll-reveal">
             <span class="journey-dot" aria-hidden="true"></span>
-            <div class="journey-card aurora-card">
+            <div class="journey-card aurora-card tilt-card">
               <span class="journey-label">July - August 2026</span>
               <p class="journey-text">Python Programming Intern, InternPe (two weeks)</p>
             </div>
@@ -103,7 +161,7 @@
 
           <div class="journey-item scroll-reveal">
             <span class="journey-dot" aria-hidden="true"></span>
-            <div class="journey-card aurora-card">
+            <div class="journey-card aurora-card tilt-card">
               <span class="journey-label">Activity</span>
               <p class="journey-text">Treasure Hunt Coordinator for a cultural event</p>
             </div>
@@ -111,7 +169,7 @@
 
           <div class="journey-item scroll-reveal">
             <span class="journey-dot" aria-hidden="true"></span>
-            <div class="journey-card aurora-card">
+            <div class="journey-card aurora-card tilt-card">
               <span class="journey-label">Now</span>
               <p class="journey-text">Building an AI Predictive Personnel Stress and Welfare Monitoring System</p>
             </div>
@@ -130,24 +188,30 @@
             <h3 class="skill-group-label">Programming</h3>
             <div class="skill-pills">
               <span class="skill-pill">Python (Basic)</span>
-              <span class="skill-pill">HTML</span>
-              <span class="skill-pill">CSS</span>
-              <span class="skill-pill">Flask</span>
-              <span class="skill-pill">Machine Learning</span>
             </div>
           </div>
 
           <div class="skill-group scroll-reveal">
-            <h3 class="skill-group-label">Version Control</h3>
+            <h3 class="skill-group-label">Web</h3>
             <div class="skill-pills">
-              <span class="skill-pill">Git</span>
-              <span class="skill-pill">GitHub</span>
+              <span class="skill-pill">HTML</span>
+              <span class="skill-pill">CSS</span>
+              <span class="skill-pill">Flask</span>
+            </div>
+          </div>
+
+          <div class="skill-group scroll-reveal">
+            <h3 class="skill-group-label">Concepts</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Machine Learning</span>
             </div>
           </div>
 
           <div class="skill-group scroll-reveal">
             <h3 class="skill-group-label">Tools</h3>
             <div class="skill-pills">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
               <span class="skill-pill">VS Code</span>
               <span class="skill-pill">Antigravity</span>
             </div>
@@ -163,7 +227,7 @@
 
         <div class="projects-bento">
           <!-- Featured Live Project -->
-          <article class="project-card project-featured aurora-card scroll-reveal">
+          <article class="project-card project-featured aurora-card tilt-card scroll-reveal">
             <div class="project-media">
               <div class="project-placeholder" aria-hidden="true">
                 <span class="placeholder-label">Project Preview</span>
@@ -199,7 +263,7 @@
           </article>
 
           <!-- Upcoming Project -->
-          <article class="project-card aurora-card scroll-reveal">
+          <article class="project-card aurora-card tilt-card scroll-reveal">
             <div class="project-top">
               <span class="status-badge status-upcoming">Upcoming</span>
               <h3 class="project-title">Audict.AI</h3>
@@ -210,7 +274,7 @@
           </article>
 
           <!-- Planned Project -->
-          <article class="project-card aurora-card scroll-reveal">
+          <article class="project-card aurora-card tilt-card scroll-reveal">
             <div class="project-top">
               <span class="status-badge status-planned">Planned</span>
               <h3 class="project-title">Story-based Learning Website</h3>
@@ -223,7 +287,7 @@
       </div>
     </section>
 
-    <!-- Education section (content kept as it is) -->
+    <!-- Education section -->
     <section id="education" class="section">
       <div class="container">
         <h2 class="section-heading scroll-reveal">Education</h2>
@@ -231,7 +295,7 @@
         <div class="timeline">
           <div class="timeline-item scroll-reveal">
             <span class="timeline-dot" aria-hidden="true"></span>
-            <div class="timeline-card">
+            <div class="timeline-card aurora-card tilt-card">
               <span class="timeline-year">2023 - 2027</span>
               <h3 class="timeline-title">B.Tech Computer Science and Business Systems</h3>
               <p class="timeline-place">PERI Institute of Technology</p>
@@ -241,23 +305,23 @@
       </div>
     </section>
 
-    <!-- Certificates section (content kept as it is) -->
+    <!-- Certificates section -->
     <section id="certificates" class="section">
       <div class="container">
         <h2 class="section-heading scroll-reveal">Certificates</h2>
 
         <div class="certificates-grid">
-          <div class="certificate-card scroll-reveal">
+          <div class="certificate-card aurora-card tilt-card scroll-reveal">
             <h3 class="certificate-title">Python Programming</h3>
             <p class="certificate-issuer">InternPe</p>
           </div>
 
-          <div class="certificate-card scroll-reveal">
+          <div class="certificate-card aurora-card tilt-card scroll-reveal">
             <h3 class="certificate-title">Introduction to Cyber Security</h3>
             <p class="certificate-issuer">Simplilearn</p>
           </div>
 
-          <div class="certificate-card scroll-reveal">
+          <div class="certificate-card aurora-card tilt-card scroll-reveal">
             <h3 class="certificate-title">GenAI Powered Data Analytics Job Simulation</h3>
             <p class="certificate-issuer">Forage</p>
           </div>
@@ -265,7 +329,7 @@
       </div>
     </section>
 
-    <!-- Contact section (content kept as it is) -->
+    <!-- Contact section -->
     <section id="contact" class="section">
       <div class="container">
         <h2 class="section-heading scroll-reveal">Contact</h2>
@@ -274,17 +338,17 @@
         </p>
 
         <div class="contact-grid">
-          <a href="mailto:dharunn2005@gmail.com" class="contact-card scroll-reveal">
+          <a href="mailto:dharunn2005@gmail.com" class="contact-card aurora-card tilt-card scroll-reveal">
             <h3 class="contact-label">Email</h3>
             <p class="contact-value">dharunn2005@gmail.com</p>
           </a>
 
-          <a href="https://github.com/dharuntech275" target="_blank" rel="noopener noreferrer" class="contact-card scroll-reveal">
+          <a href="https://github.com/dharuntech275" target="_blank" rel="noopener noreferrer" class="contact-card aurora-card tilt-card scroll-reveal">
             <h3 class="contact-label">GitHub</h3>
             <p class="contact-value">github.com/dharuntech275</p>
           </a>
 
-          <a href="https://www.linkedin.com/in/dharun-sundaram-0763b6280/" target="_blank" rel="noopener noreferrer" class="contact-card scroll-reveal">
+          <a href="https://www.linkedin.com/in/dharun-sundaram-0763b6280/" target="_blank" rel="noopener noreferrer" class="contact-card aurora-card tilt-card scroll-reveal">
             <h3 class="contact-label">LinkedIn</h3>
             <p class="contact-value">linkedin.com/in/dharun-sundaram-0763b6280</p>
           </a>
@@ -293,7 +357,7 @@
     </section>
   </main>
 
-  <!-- Three.js r128 for the Home 3D crystal animation -->
+  <!-- Three.js r128 for the subtle 3D crystal behind the hero photo -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
   <!-- Main JavaScript file -->
