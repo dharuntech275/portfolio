@@ -383,6 +383,72 @@ h1, h2, h3, h4 {
   line-height: 1.9;
 }
 
+/* My Journey: vertical glowing timeline */
+.journey-timeline {
+  margin-top: 2.2rem;
+  position: relative;
+  padding-left: 2.4rem;
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.journey-timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 7px;
+  width: 2px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--violet), var(--pink), var(--peach));
+  box-shadow: 0 0 12px rgba(139, 92, 246, 0.55), 0 0 22px rgba(244, 114, 182, 0.35);
+}
+
+.journey-item {
+  position: relative;
+}
+
+.journey-dot {
+  position: absolute;
+  left: -2.4rem;
+  top: 1.55rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--violet), var(--pink));
+  border: 3px solid var(--bg-dark);
+  box-shadow: 0 0 14px rgba(244, 114, 182, 0.7);
+}
+
+.journey-card {
+  padding: 1.35rem 1.7rem;
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+}
+
+.journey-label {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--peach);
+  background-color: rgba(253, 186, 116, 0.12);
+  border: 1px solid rgba(253, 186, 116, 0.35);
+  padding: 0.25rem 0.78rem;
+  border-radius: 999px;
+  margin-bottom: 0.65rem;
+}
+
+.journey-text {
+  color: var(--text-main);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
 /* Skills: floating glass pills grouped by category */
 .skills-groups {
   margin-top: 2rem;
