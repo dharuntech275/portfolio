@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dharun M | Portfolio</title>
+  <meta name="description" content="Portfolio of Dharun M, B.Tech Computer Science and Business Systems student.">
+
+  <!-- Google Fonts: Sora for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Animated blurred aurora background blobs -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="blob blob-violet"></div>
+    <div class="blob blob-pink"></div>
+    <div class="blob blob-peach"></div>
+  </div>
+
+  <!-- Floating pill-shaped navigation menu at the bottom center -->
+  <nav class="pill-nav" aria-label="Portfolio navigation">
+    <a href="#home" class="pill-link active">Home</a>
+    <a href="#about" class="pill-link">About</a>
+    <a href="#skills" class="pill-link">Skills</a>
+    <a href="#projects" class="pill-link">Projects</a>
+    <a href="#education" class="pill-link">Education</a>
+    <a href="#certificates" class="pill-link">Certificates</a>
+    <a href="#contact" class="pill-link">Contact</a>
+  </nav>
+
+  <main>
+    <!-- Home section -->
+    <section id="home" class="hero">
+      <div class="container hero-center">
+        <span class="availability-badge entrance delay-1">Open to internships and jobs</span>
+        <h1 class="hero-name entrance delay-2">Dharun M</h1>
+        <p class="hero-subtitle entrance delay-3">B.Tech Computer Science and Business Systems Student</p>
+
+        <div class="hero-buttons entrance delay-4">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-glass">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-heading scroll-reveal">About</h2>
+        <div class="about-card aurora-card scroll-reveal">
+          <p class="about-text">
+            I am Dharun M, a B.Tech Computer Science and Business Systems student at PERI Institute of Technology (2023-2027). I am learning Python and building practical projects, including an AI Predictive Personnel Stress and Welfare Monitoring System. I am looking for internship and job opportunities.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-heading scroll-reveal">Skills</h2>
+
+        <div class="skills-groups">
+          <div class="skill-group scroll-reveal">
+            <h3 class="skill-group-label">Programming</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Python (Basic)</span>
+            </div>
+          </div>
+
+          <div class="skill-group scroll-reveal">
+            <h3 class="skill-group-label">Version Control</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">Git</span>
+              <span class="skill-pill">GitHub</span>
+            </div>
+          </div>
+
+          <div class="skill-group scroll-reveal">
+            <h3 class="skill-group-label">Tools</h3>
+            <div class="skill-pills">
+              <span class="skill-pill">VS Code</span>
+              <span class="skill-pill">Antigravity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-heading scroll-reveal">Projects</h2>
+
+        <div class="projects-bento">
+          <!-- Featured Live Project -->
+          <article class="project-card project-featured aurora-card scroll-reveal">
+            <div class="project-media">
+              <div class="project-placeholder" aria-hidden="true">
+                <span class="placeholder-label">Project Preview</span>
+              </div>
+              <img
+                src="images/project1.png"
+                alt="AI Predictive Personnel Stress and Welfare Monitoring System screenshot"
+                class="project-image"
+                onerror="this.style.display='none';"
+              >
+            </div>
+
+            <div class="project-info">
+              <div class="project-top">
+                <span class="status-badge status-live">Live</span>
+                <h3 class="project-title project-title-lg">AI Predictive Personnel Stress and Welfare Monitoring System</h3>
+                <p class="project-description">
+                  A web app to monitor personnel stress and welfare, with separate roles for personnel, officers and admin.
+                </p>
+              </div>
+
+              <div class="project-bottom">
+                <div class="project-tech">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Flask</span>
+                </div>
+                <div class="project-buttons">
+                  <a href="https://apps-nu-henna.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo</a>
+                  <a href="https://github.com/dharuntech275/APPS-" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Upcoming Project -->
+          <article class="project-card aurora-card scroll-reveal">
+            <div class="project-top">
+              <span class="status-badge status-upcoming">Upcoming</span>
+              <h3 class="project-title">Audict.AI</h3>
+              <p class="project-description">
+                An upcoming AI project.
+              </p>
+            </div>
+          </article>
+
+          <!-- Planned Project -->
+          <article class="project-card aurora-card scroll-reveal">
+            <div class="project-top">
+              <span class="status-badge status-planned">Planned</span>
+              <h3 class="project-title">Story-based Learning Website</h3>
+              <p class="project-description">
+                A website that explains college subjects in an easy way through stories.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education section (content kept as it is) -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-heading scroll-reveal">Education</h2>
+
+        <div class="timeline">
+          <div class="timeline-item scroll-reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year">2023 - 2027</span>
+              <h3 class="timeline-title">B.Tech Computer Science and Business Systems</h3>
+              <p class="timeline-place">PERI Institute of Technology</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates section (content kept as it is) -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <h2 class="section-heading scroll-reveal">Certificates</h2>
+
+        <div class="certificates-grid">
+          <div class="certificate-card scroll-reveal">
+            <h3 class="certificate-title">Python Programming</h3>
+            <p class="certificate-issuer">InternPe</p>
+          </div>
+
+          <div class="certificate-card scroll-reveal">
+            <h3 class="certificate-title">Introduction to Cyber Security</h3>
+            <p class="certificate-issuer">Simplilearn</p>
+          </div>
+
+          <div class="certificate-card scroll-reveal">
+            <h3 class="certificate-title">GenAI Powered Data Analytics Job Simulation</h3>
+            <p class="certificate-issuer">Forage</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact section (content kept as it is) -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-heading scroll-reveal">Contact</h2>
+        <p class="contact-intro scroll-reveal">
+          I am open to internship and job opportunities. Feel free to contact me.
+        </p>
+
+        <div class="contact-grid">
+          <a href="mailto:dharunn2005@gmail.com" class="contact-card scroll-reveal">
+            <h3 class="contact-label">Email</h3>
+            <p class="contact-value">dharunn2005@gmail.com</p>
+          </a>
+
+          <a href="https://github.com/dharuntech275" target="_blank" rel="noopener noreferrer" class="contact-card scroll-reveal">
+            <h3 class="contact-label">GitHub</h3>
+            <p class="contact-value">github.com/dharuntech275</p>
+          </a>
+
+          <a href="https://www.linkedin.com/in/dharun-sundaram-0763b6280/" target="_blank" rel="noopener noreferrer" class="contact-card scroll-reveal">
+            <h3 class="contact-label">LinkedIn</h3>
+            <p class="contact-value">linkedin.com/in/dharun-sundaram-0763b6280</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Main JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
