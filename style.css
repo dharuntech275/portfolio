@@ -166,12 +166,11 @@ h1, h2, h3, h4 {
 
 /* Centered Home section */
 .hero {
-  min-height: 100vh;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   text-align: center;
-  padding: 64px 0 120px;
+  padding: 56px 0 80px;
 }
 
 .hero-center {
@@ -757,7 +756,7 @@ h1, h2, h3, h4 {
   }
 
   .hero {
-    padding: 48px 0 100px;
+    padding: 40px 0 64px;
   }
 
   .about-card,

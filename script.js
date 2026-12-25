@@ -1,11 +1,28 @@
 // Highlight the active link in the floating bottom pill menu
+const pillNav = document.querySelector(".pill-nav");
 const pillLinks = document.querySelectorAll(".pill-link");
 const sections = document.querySelectorAll("main section[id]");
+let activeSectionId = "home";
 
 function setActiveLink(sectionId) {
+  if (sectionId === activeSectionId) {
+    return;
+  }
+
+  activeSectionId = sectionId;
+
   pillLinks.forEach((link) => {
     const isActive = link.getAttribute("href") === `#${sectionId}`;
     link.classList.toggle("active", isActive);
+
+    // On mobile, scroll the bottom menu so the active item stays visible
+    if (isActive && pillNav.scrollWidth > pillNav.clientWidth) {
+      link.scrollIntoView({
+        behavior: "smooth",
+        inline: "center",
+        block: "nearest"
+      });
+    }
   });
 }
 
