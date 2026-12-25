@@ -38,14 +38,23 @@
   <main>
     <!-- Home section -->
     <section id="home" class="hero">
-      <div class="container hero-center">
-        <h1 class="hero-name entrance delay-1">Dharun M</h1>
-        <p class="hero-subtitle entrance delay-2">B.Tech Computer Science and Business Systems Student</p>
+      <div class="container hero-layout">
+        <!-- Left on desktop: text and buttons -->
+        <div class="hero-content">
+          <h1 class="hero-name entrance delay-1">Dharun M</h1>
+          <p class="hero-subtitle entrance delay-2">B.Tech Computer Science and Business Systems Student</p>
 
-        <div class="hero-buttons entrance delay-3">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="#contact" class="btn btn-glass">Contact Me</a>
-          <a href="resume.pdf" download class="btn btn-glass">Download Resume</a>
+          <div class="hero-buttons entrance delay-3">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-glass">Contact Me</a>
+            <a href="resume.pdf" download class="btn btn-glass">Download Resume</a>
+          </div>
+        </div>
+
+        <!-- Right on desktop (above name on mobile): 3D crystal visual -->
+        <div class="hero-visual entrance delay-2" id="heroVisual" aria-hidden="true">
+          <canvas id="crystalCanvas"></canvas>
+          <div class="crystal-fallback" id="crystalFallback"></div>
         </div>
       </div>
     </section>
@@ -283,6 +292,9 @@
       </div>
     </section>
   </main>
+
+  <!-- Three.js r128 for the Home 3D crystal animation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 
   <!-- Main JavaScript file -->
   <script src="script.js"></script>
